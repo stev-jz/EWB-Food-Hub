@@ -6,18 +6,10 @@
     "lat": 43.659933,
     "lng": -79.391664,
     "type": "Korean Caf\u00e9",
-    "hours": {
-      "Monday": "8:00 AM\u20136:00 PM",
-      "Tuesday": "8:00 AM\u20136:00 PM",
-      "Wednesday": "8:00 AM\u20136:00 PM",
-      "Thursday": "Closed",
-      "Friday": "Closed",
-      "Saturday": "Closed",
-      "Sunday": "Closed"
-    },
+    "hours": null,
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.408638"
+    "last_updated": "2026-12-24T19:27:47.566764"
   },
   {
     "id": 10985,
@@ -29,7 +21,7 @@
     "hours": null,
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.408780"
+    "last_updated": "2026-12-24T19:27:47.566870"
   },
   {
     "id": 3649,
@@ -41,7 +33,7 @@
     "hours": null,
     "hours_message": "For up-to-date operating hours and meal plan details please visit the Hart House website",
     "url": "https://harthouse.ca/contact/hours#arbor-room",
-    "last_updated": "2026-12-23T19:30:27.408892"
+    "last_updated": "2026-12-24T19:27:47.566994"
   },
   {
     "id": 10066,
@@ -61,7 +53,7 @@
     },
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.409962"
+    "last_updated": "2026-12-24T19:27:47.568200"
   },
   {
     "id": 10046,
@@ -81,7 +73,7 @@
     },
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.410980"
+    "last_updated": "2026-12-24T19:27:47.569122"
   },
   {
     "id": 1274,
@@ -101,7 +93,7 @@
     },
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.411851"
+    "last_updated": "2026-12-24T19:27:47.569829"
   },
   {
     "id": 3536,
@@ -113,7 +105,7 @@
     "hours": null,
     "hours_message": "For up-to-date operating hours and meal plan details please visit the University College website",
     "url": "https://www.uc.utoronto.ca/students-current-students-food-cafe-reznikoff",
-    "last_updated": "2026-12-23T19:30:27.411949"
+    "last_updated": "2026-12-24T19:27:47.569917"
   },
   {
     "id": 660,
@@ -125,7 +117,7 @@
     "hours": null,
     "hours_message": "",
     "url": "https://foodservices.utoronto.ca/campus-one-dining-commons/",
-    "last_updated": "2026-12-23T19:30:27.412022"
+    "last_updated": "2026-12-24T19:27:47.569978"
   },
   {
     "id": 4302,
@@ -137,7 +129,7 @@
     "hours": null,
     "hours_message": "For up-to-date operating hours and meal plan details please visit the St. Michael's website",
     "url": "https://stmikes.utoronto.ca/community/st-michaels-college-residence/residence-life-meal-plans",
-    "last_updated": "2026-12-23T19:30:27.412109"
+    "last_updated": "2026-12-24T19:27:47.570049"
   },
   {
     "id": 2279,
@@ -149,7 +141,7 @@
     "hours": null,
     "hours_message": "",
     "url": "https://foodservices.utoronto.ca/chestnut-dining-commons/",
-    "last_updated": "2026-12-23T19:30:27.412170"
+    "last_updated": "2026-12-24T19:27:47.570184"
   },
   {
     "id": 11038,
@@ -161,7 +153,7 @@
     "hours": null,
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.412233"
+    "last_updated": "2026-12-24T19:27:47.570249"
   },
   {
     "id": 10051,
@@ -181,7 +173,7 @@
     },
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.413237"
+    "last_updated": "2026-12-24T19:27:47.571080"
   },
   {
     "id": 10054,
@@ -201,7 +193,7 @@
     },
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.414314"
+    "last_updated": "2026-12-24T19:27:47.571928"
   },
   {
     "id": 3533,
@@ -213,7 +205,7 @@
     "hours": null,
     "hours_message": "For up-to-date operating hours and meal plan details please visit the Gallery Grill website",
     "url": "https://harthouse.ca/gallery-grill",
-    "last_updated": "2026-12-23T19:30:27.414411"
+    "last_updated": "2026-12-24T19:27:47.572003"
   },
   {
     "id": 3539,
@@ -225,7 +217,7 @@
     "hours": null,
     "hours_message": "For up-to-date operating hours and meal plan details please visit the University College website",
     "url": "https://www.uc.utoronto.ca/students-current-students-food-howard-ferguson-dining-hall",
-    "last_updated": "2026-12-23T19:30:27.414497"
+    "last_updated": "2026-12-24T19:27:47.572071"
   },
   {
     "id": 4305,
@@ -237,7 +229,7 @@
     "hours": null,
     "hours_message": "For up-to-date operating hours and location details please visit the St. Michael's website",
     "url": "https://library.stmikes.utoronto.ca/using-the-library/hours/",
-    "last_updated": "2026-12-23T19:30:27.414580"
+    "last_updated": "2026-12-24T19:27:47.572236"
   },
   {
     "id": 11311,
@@ -249,7 +241,7 @@
     "hours": null,
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.414648"
+    "last_updated": "2026-12-24T19:27:47.572296"
   },
   {
     "id": 10063,
@@ -269,7 +261,7 @@
     },
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.415499"
+    "last_updated": "2026-12-24T19:27:47.573038"
   },
   {
     "id": 6468,
@@ -281,7 +273,7 @@
     "hours": null,
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.415572"
+    "last_updated": "2026-12-24T19:27:47.573094"
   },
   {
     "id": 10069,
@@ -301,7 +293,7 @@
     },
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.416660"
+    "last_updated": "2026-12-24T19:27:47.573943"
   },
   {
     "id": 4308,
@@ -313,7 +305,7 @@
     "hours": null,
     "hours_message": "For up-to-date operating hours and meal plan details please visit the St. Michael's website",
     "url": "https://stmikes.utoronto.ca/news/brennan-hall-puts-community-at-the-heart-of-st-mikes",
-    "last_updated": "2026-12-23T19:30:27.416767"
+    "last_updated": "2026-12-24T19:27:47.574021"
   },
   {
     "id": 10617,
@@ -325,7 +317,7 @@
     "hours": null,
     "hours_message": "",
     "url": "https://foodservices.utoronto.ca/msb-food-hall/",
-    "last_updated": "2026-12-23T19:30:27.416830"
+    "last_updated": "2026-12-24T19:27:47.574070"
   },
   {
     "id": 10452,
@@ -337,7 +329,7 @@
     "hours": null,
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.416890"
+    "last_updated": "2026-12-24T19:27:47.574221"
   },
   {
     "id": 2282,
@@ -349,7 +341,7 @@
     "hours": null,
     "hours_message": "",
     "url": "https://foodservices.utoronto.ca/new-college-dining-commons/",
-    "last_updated": "2026-12-23T19:30:27.416951"
+    "last_updated": "2026-12-24T19:27:47.574271"
   },
   {
     "id": 11631,
@@ -361,7 +353,7 @@
     "hours": null,
     "hours_message": "",
     "url": "https://foodservices.utoronto.ca/oak-house-dining-commons/",
-    "last_updated": "2026-12-23T19:30:27.417017"
+    "last_updated": "2026-12-24T19:27:47.574318"
   },
   {
     "id": 10080,
@@ -381,7 +373,7 @@
     },
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.418486"
+    "last_updated": "2026-12-24T19:27:47.575155"
   },
   {
     "id": 10619,
@@ -393,7 +385,7 @@
     "hours": null,
     "hours_message": "",
     "url": "https://foodservices.utoronto.ca/robarts-food-hall/",
-    "last_updated": "2026-12-23T19:30:27.418576"
+    "last_updated": "2026-12-24T19:27:47.575211"
   },
   {
     "id": 10060,
@@ -413,7 +405,7 @@
     },
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.420036"
+    "last_updated": "2026-12-24T19:27:47.576035"
   },
   {
     "id": 686,
@@ -425,7 +417,7 @@
     "hours": null,
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.420126"
+    "last_updated": "2026-12-24T19:27:47.576186"
   },
   {
     "id": 4980,
@@ -437,7 +429,7 @@
     "hours": null,
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.420200"
+    "last_updated": "2026-12-24T19:27:47.576238"
   },
   {
     "id": 2212,
@@ -449,7 +441,7 @@
     "hours": null,
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.420270"
+    "last_updated": "2026-12-24T19:27:47.576285"
   },
   {
     "id": 2214,
@@ -461,7 +453,7 @@
     "hours": null,
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.420342"
+    "last_updated": "2026-12-24T19:27:47.576331"
   },
   {
     "id": 10621,
@@ -473,7 +465,7 @@
     "hours": null,
     "hours_message": "",
     "url": "https://foodservices.utoronto.ca/sids-food-hall/",
-    "last_updated": "2026-12-23T19:30:27.420421"
+    "last_updated": "2026-12-24T19:27:47.576380"
   },
   {
     "id": 2221,
@@ -482,18 +474,10 @@
     "lat": 43.664461,
     "lng": -79.399004,
     "type": "COFFEE, TEA, BAKED GOODS, SNACKS",
-    "hours": {
-      "Monday": "8:30 AM\u20137:00 PM",
-      "Tuesday": "8:30 AM\u20137:00 PM",
-      "Wednesday": "8:30 AM\u20135:00 PM",
-      "Thursday": "Closed",
-      "Friday": "Closed",
-      "Saturday": "Closed",
-      "Sunday": "Closed"
-    },
+    "hours": null,
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.421316"
+    "last_updated": "2026-12-24T19:27:47.576424"
   },
   {
     "id": 10077,
@@ -513,7 +497,7 @@
     },
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.422420"
+    "last_updated": "2026-12-24T19:27:47.577148"
   },
   {
     "id": 1264,
@@ -525,7 +509,7 @@
     "hours": null,
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.422498"
+    "last_updated": "2026-12-24T19:27:47.577202"
   },
   {
     "id": 3853,
@@ -537,7 +521,7 @@
     "hours": null,
     "hours_message": "For up-to-date operating hours and meal plan details please visit the Trinity website",
     "url": "https://www.trinity.utoronto.ca/engage/dining-at-trinity/",
-    "last_updated": "2026-12-23T19:30:27.422593"
+    "last_updated": "2026-12-24T19:27:47.577266"
   },
   {
     "id": 2237,
@@ -549,7 +533,7 @@
     "hours": null,
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.422662"
+    "last_updated": "2026-12-24T19:27:47.577312"
   },
   {
     "id": 4151,
@@ -561,7 +545,7 @@
     "hours": null,
     "hours_message": "For up-to-date operating hours and meal plan details please visit The Faculty Club website.",
     "url": "https://www.facultyclub.utoronto.ca",
-    "last_updated": "2026-12-23T19:30:27.422726"
+    "last_updated": "2026-12-24T19:27:47.577346"
   },
   {
     "id": 10074,
@@ -581,7 +565,7 @@
     },
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.423804"
+    "last_updated": "2026-12-24T19:27:47.578245"
   },
   {
     "id": 9765,
@@ -593,7 +577,7 @@
     "hours": null,
     "hours_message": "",
     "url": "",
-    "last_updated": "2026-12-23T19:30:27.423890"
+    "last_updated": "2026-12-24T19:27:47.578301"
   },
   {
     "id": 2239,
@@ -605,6 +589,6 @@
     "hours": null,
     "hours_message": "For up-to-date operating hours please visit the Wolfond Centre website",
     "url": "https://hillelontario.org/uoft/",
-    "last_updated": "2026-12-23T19:30:27.423989"
+    "last_updated": "2026-12-24T19:27:47.578365"
   }
 ]
